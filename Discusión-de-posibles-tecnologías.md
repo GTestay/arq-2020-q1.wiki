@@ -3,7 +3,10 @@
 Inserte su opinión...
 
 #### Angular (Dave)
-Inserte su opinión...
+- Orientado a Componentes
+- Es un Framework y no una librería por lo que estas "mas atado" a como se hacen las cosas.
+- Cuenta con un Cli para crear nuevos componentes, lo cuál es muy práctico.
+- Tutorial inicial muy facil de seguir.
 
 #### Vue (Gaston)
 Inserte su opinión...

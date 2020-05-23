@@ -6,7 +6,7 @@ Inserte su opinión...
 - Orientado a Componentes
 - Es un Framework y no una librería por lo que estas "mas atado" a como se hacen las cosas.
 - Cuenta con un Cli para crear nuevos componentes, lo cuál es muy práctico.
-- Tutorial inicial muy facil de seguir.
+- Documentación confusa (el tutorial muestra una forma de hacer las cosas; las real Docs, otra.
 
 #### Vue (Gaston)
 Inserte su opinión...

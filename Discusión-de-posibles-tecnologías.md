@@ -8,6 +8,8 @@ Inserte su opinión...
 - Cuenta con un Cli para crear nuevos componentes, lo cuál es muy práctico.
 - Documentación confusa (el tutorial muestra una forma de hacer las cosas; las real Docs, otra)
 - Cuenta con inyección de dependencias.
+- Hacer requests a un server esta resuelto dentro del Framework
+- Hay muchas "palabras" del dominio de Angular que pueden llegar a confundir a personas que no usaron el Framework antes.
 
 #### Vue (Gaston)
 Inserte su opinión...

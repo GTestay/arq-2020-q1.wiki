@@ -11,11 +11,13 @@
 
 #### Vue (Gaston)
 **_Documentación:_**
-Me costó seguir bastante los ejemplos, ya que a veces cambiaban radicalmente la complejidad, e integrarlo con material UI fue más díficil porque los mismos ejemplos no andaban a veces.
+Me costó seguir bastante los ejemplos, ya que a veces cambiaban radicalmente la complejidad, e integrarlo con material UI fue más díficil porque los mismos ejemplos no andaban a veces. 
+
 **_SetUp:_**
 La página oficial de [vue](vuejs.org) tiene un setup step-by-step, usé _yarn_ para instalarlo.
 **_Uso:_**
-Es orientado a componentes,
+Es orientado a componentes, tiene para hacer request de forma nativa, se puede alterar el estado global.
+La lógica del componentes está separada del HTML (a diferencia de react), se puede separar el HTML, la lógica y el css. Tiene **_directivas_** que se declaran en el html e indica donde hace el binding ejecutando la lógica del componente.
 
 
 #### Preact (Martin)

@@ -26,7 +26,7 @@ Crear la app me fue muy simple, utilizando la guía de referencia del sitio. A t
 ### DDBB
 #### Mongo (Dave)
 Es una DDBB de uso gratuito orientada a documentos, que guardar la información en formato JSON. Una posiblidad interesante que ofrece Mongo es MongoDB Atlas que ofrece DB as a Service. En adición a Mongo, también estoy usando MongoExpress, que es un pequeño server que permite consultar el estado de la DB en una WebApp.
-**En mi caso, elegí Mongo para interactuar con Node en el Backend por la simpleza y la facilidad que hay de mapear objetos de un lado hacia el otro, sin mucha necesidad de procesar la información.**
+**En nuestro caso, elegimos Mongo para interactuar con Node en el Backend por la simpleza y la facilidad que hay de mapear objetos de un lado hacia el otro, sin mucha necesidad de procesar la información.**
 
 #### SQLite (Martin)
 Es la BBDD default de Djando, con lo cual ya existe una compatibilidad pensada de antemano, aunque no quita que, a través de ciertos cambios en la configuración, no puedas usar otras BBDDs. Es similar a SQL, solo que la BBDD se encuentra encriptada en un archivo dentro de tu propio proyecto. La sintaxis es SQL, por ende, tiene cierta ventaja ya que nosotros utilizamos anteriormente más herramientas que permite hacer queries de este tipo. Tiene un cliente oficial por si se quiere llegar a utilizar que es https://sqlitebrowser.org/.
